@@ -1,0 +1,5 @@
+
+# --- Initial Structure Ignores ---
+./bin/
+./lib/
+
